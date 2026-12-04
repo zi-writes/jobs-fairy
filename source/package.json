@@ -1,0 +1,12 @@
+{
+  "name": "jobs-fairy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal job search with Jev (TypeSafe) as the decision layer",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "NO_SCHEDULE=1 node --watch server/index.js"
+  },
+  "engines": { "node": ">=22" }
+}
